@@ -13,5 +13,4 @@ It has purity in spectrum which means it does not have any unwanted frequency bu
 Thus we need to design a PLL having a pure spectral as well as flexibility.
 PLL is a control system which mimics the reference signal having the same frequency and a constant phase difference between the reference signal and output signal generated.
 
-![](C:\Users\Richa\OneDrive\Desktop\VSD - Workshop)
 
